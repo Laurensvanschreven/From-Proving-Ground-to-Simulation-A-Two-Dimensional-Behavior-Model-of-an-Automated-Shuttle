@@ -1,8 +1,8 @@
 # From Proving Ground to Simulation: A Two-Dimensional Behavior Model of an Automated Shuttle
 
-Low-speed automated shuttles are increasingly deployed in mixed traffic, where they share space with other vehicles and vulnerable road users (VRUs). Their independent safety assessment still mostly relies on costly physical tests, and can therefore only cover a limited number of scenarios. Simulation-based assessment could extend this coverage, but requires a shuttle model validated against the real vehicle's behavior. 
+Low-speed automated shuttles are increasingly deployed in mixed traffic, where they share space with other vehicles and vulnerable road users (VRUs). Their independent safety assessment still mostly relies on costly physical tests, and can therefore only cover a limited number of scenarios. Simulation-based assessment could extend this coverage, but requires a shuttle model validated against the real vehicle's behavior.
 
-This repository contains a two-dimensional microsimulation model of an automated shuttle. Built on the existing interaction framework of [AV-Simulation-at-Intersections](https://github.com/SaeedRahmani/AV-Simulation-at-Intersections).
+This repository contains a two-dimensional microsimulation model of an automated shuttle, built on the existing interaction framework of [AV-Simulation-at-Intersections](https://github.com/SaeedRahmani/AV-Simulation-at-Intersections).
 
 <img src="assets/ez10.jpg" alt="EasyMile EZ10 shuttle" width="480">
 
@@ -133,9 +133,6 @@ python -m shuttle_sim --split validation --live
 | `--start 12.5` | start rolling at this time of the recording [s] |
 
 ## Project structure
-
-
-Code:
 
 ```text
 From-Proving-Ground-to-Simulation-A-Two-Dimensional-Behavior-Model-of-an-Automated-Shuttle/
