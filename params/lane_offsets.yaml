@@ -1,0 +1,16 @@
+source:
+  offsets_m: median sideways offset of the recorded drives on 11 lanes
+values:
+  enabled: true
+  offsets_m:
+    added:lane_change_south_out: 0.087
+    '{0d90df82-e708-38cb-af4a-4c5ab32da86a}:tail': 0.248
+    '{46356af4-9fe1-38ec-9c04-1755f850e4a4}': -0.192
+    '{6aae8fa3-bd09-3e71-a7f3-534fe95420f6}': 0.283
+    '{7d6e0c26-f834-3c2f-a970-b75964f4055b}': 0.249
+    '{8bb880b0-d8bb-3ae4-8dae-9eeb53c3c053}': 0.159
+    '{8be18e16-22b0-3610-b36d-8ecd6b76e10a}': 0.435
+    '{a9809233-76fa-3760-a72a-b0de0a065c50}': -0.16
+    '{caf5c84c-dd38-36cf-9d29-16b0e24bce6d}': 0.535
+    '{dd0271be-accb-3dcd-95f7-216377d299d1}:tail': 0.747
+    '{f047a400-fedd-3e32-a046-3965b35e28a3}': 0.47

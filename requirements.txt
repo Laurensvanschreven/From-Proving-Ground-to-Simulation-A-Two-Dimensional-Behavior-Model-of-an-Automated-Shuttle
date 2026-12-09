@@ -1,0 +1,9 @@
+numpy
+scipy
+cvxpy
+matplotlib
+pandas
+pyyaml
+pytest
+scikit-learn
+shapely>=2.0

@@ -1,0 +1,14 @@
+# generated data
+cache/
+results/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# editors / os
+.idea/
+.vscode/
+.DS_Store

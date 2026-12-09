@@ -1,0 +1,4 @@
+source:
+  delay_s: literature (Betz et al. 2023, SAE Int. J. CAV 6(3), doi:10.4271/12-06-03-0018)
+values:
+  delay_s: 0.3

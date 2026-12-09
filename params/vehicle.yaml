@@ -1,0 +1,15 @@
+source:
+  length_m, width_m: EZ10 specifications (Donaldson 2020, Unmanned Systems Technology 31, pp. 21-33,
+    https://www.ust-media.com/ust-magazine/UST031/21/)
+  wheelbase_m: Wikipedia, EasyMile EZ10 infobox, 2.80 m, no source given there
+    (https://en.wikipedia.org/wiki/EasyMile_EZ10, accessed 2026-12-08)
+  gps_ahead_of_center_m: GPS antenna at the body center (JRC test team)
+  no_slip_behind_gps_m: slip angle against curvature on 11 runs, R2 0.96
+  max_steer_deg: 99.9th percentile of the recorded steering angle
+values:
+  wheelbase_m: 2.8
+  width_m: 1.892
+  length_m: 4.05
+  max_steer_deg: 29.17
+  gps_ahead_of_center_m: 0.0
+  no_slip_behind_gps_m: 0.833

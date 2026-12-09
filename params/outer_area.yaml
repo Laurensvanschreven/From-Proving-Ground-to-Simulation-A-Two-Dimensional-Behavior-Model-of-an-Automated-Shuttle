@@ -1,0 +1,13 @@
+source:
+  reach_m, headway_s: settings
+  decel_mps2: firm braking level (Gaussian mixture on braking pieces)
+  beside_m, behind_m: open-loop replay on 20 episodes, mean onset error 1.41 s
+  onset_jerk_mps3, release_jerk_mps3: ramp fits on 12 slowdowns
+values:
+  beside_m: 1.0
+  behind_m: 0.0
+  reach_m: 2.0
+  headway_s: 2.0
+  decel_mps2: 1.39
+  onset_jerk_mps3: 1.7
+  release_jerk_mps3: 0.87

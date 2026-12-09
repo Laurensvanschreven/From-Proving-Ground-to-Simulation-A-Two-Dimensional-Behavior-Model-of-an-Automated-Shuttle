@@ -1,0 +1,14 @@
+source:
+  min_gap_m, decel_mps2: 5% quantile fit of the gap against speed on 5065 moments with a leader
+  hold_gain_per_s, hold_gap_m, hold_lead_share: closed-loop grid on 26 calibration runs with a leader,
+    loss 4.89
+  lane_half_m, range_m, same_way_deg: settings
+values:
+  lane_half_m: 1.75
+  range_m: 60.0
+  same_way_deg: 45.0
+  min_gap_m: 1.73
+  decel_mps2: 0.287
+  hold_gain_per_s: 0.15
+  hold_gap_m: 3.0
+  hold_lead_share: 0.2

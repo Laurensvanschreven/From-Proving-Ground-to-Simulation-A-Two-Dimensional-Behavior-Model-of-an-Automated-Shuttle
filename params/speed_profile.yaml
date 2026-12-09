@@ -1,0 +1,24 @@
+source:
+  cruise_kmh, plateau_kmh, turn_line: held speeds on free stretches, 35 calibration runs
+  launch_mps2, brake_mps2, stop_decel_mps2: ramp fits on free acceleration and braking events
+  jerk_mps3: median jerk of the launches from standstill, used for every transition
+  start_lead, end_lead: grid search against the recorded speed in the turn
+  turn_kappa, turn_heading_deg, turn_heading_window_m, turn_sustain_m, flat_kappa, flat_sustain_m: settings
+values:
+  cruise_kmh: 19.41
+  launch_mps2: 0.4778
+  brake_mps2: 0.3645
+  stop_decel_mps2: 0.7388
+  plateau_kmh: 8.11
+  turn_line:
+    kappa: 0.11
+    slope_kmh: -27.43
+  start_lead: -0.1625
+  end_lead: -0.1275
+  turn_kappa: 0.022
+  turn_heading_deg: 10.0
+  turn_heading_window_m: 10.0
+  turn_sustain_m: 3.0
+  flat_kappa: 0.002
+  flat_sustain_m: 5.0
+  jerk_mps3: 0.835

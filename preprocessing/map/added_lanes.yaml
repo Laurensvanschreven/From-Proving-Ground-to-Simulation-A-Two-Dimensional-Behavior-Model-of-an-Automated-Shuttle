@@ -1,0 +1,30 @@
+# Movements the recorded shuttle makes that the SmartCity map lacks (added_lanes.py).
+# entry_m/exit_m and start_m/length_m are written by python -m fitting.added_lanes.
+junction_1099:
+  kind: turn
+  from_lane: '{caf5c84c-dd38-36cf-9d29-16b0e24bce6d}'
+  to_lane: '{a9809233-76fa-3760-a72a-b0de0a065c50}'
+  entry_m: 15.84
+  exit_m: 11.52
+  source: fitted on 7 calibration runs, mean distance 0.137 m
+lane_change_north:
+  kind: lane_change
+  from_lane: '{65956d9e-8202-3cf8-81bc-0efa72f7c23b}'
+  to_lane: '{83a6948c-dc7d-3e45-aa0f-27345c0380db}'
+  start_m: 39.97
+  length_m: 40.52
+  source: fitted on 4 calibration runs, mean distance 0.237 m
+lane_change_south_out:
+  kind: lane_change
+  from_lane: '{f577409c-72fa-323c-84d4-77ee497ec4e8}'
+  to_lane: '{e8692db1-dbef-3e82-8564-1f6925dc04f8}'
+  start_m: -13.84
+  length_m: 56.23
+  source: fitted on 5 calibration runs, mean distance 0.121 m
+lane_change_south_back:
+  kind: lane_change
+  from_lane: '{f047a400-fedd-3e32-a046-3965b35e28a3}'
+  to_lane: '{dd0271be-accb-3dcd-95f7-216377d299d1}'
+  start_m: 42.81
+  length_m: 26.0
+  source: fitted on 4 calibration runs, mean distance 0.054 m

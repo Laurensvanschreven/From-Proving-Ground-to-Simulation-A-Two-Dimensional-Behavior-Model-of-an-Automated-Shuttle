@@ -1,0 +1,12 @@
+source:
+  up_m, down_m, commit_m, delay_s, wait_s: open-loop replay on 9 junction runs, mean error 0.27 s
+  check_from_m: setting
+  stop_gap_m: median of 3 recorded stops
+values:
+  up_m: 6.0
+  down_m: 7.5
+  check_from_m: 10.0
+  commit_m: 4.0
+  wait_s: 1.25
+  delay_s: 0.8
+  stop_gap_m: 1.77

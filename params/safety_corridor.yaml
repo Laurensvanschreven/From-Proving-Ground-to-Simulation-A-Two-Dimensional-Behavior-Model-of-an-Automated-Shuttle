@@ -1,0 +1,13 @@
+source:
+  beside_m, reach_m, headway_s: open-loop replay on 35 calibration runs, RMS onset error 0.22 s
+  stopping_decel_mps2: setting
+  decel_mps2, jerk_mps3: median of 11 recorded emergency brakes
+  stopped_mps: setting
+values:
+  beside_m: 0.25
+  reach_m: 0.5
+  headway_s: 1.1
+  stopping_decel_mps2: 5.0
+  decel_mps2: 4.7
+  jerk_mps3: 7.8
+  stopped_mps: 0.2
